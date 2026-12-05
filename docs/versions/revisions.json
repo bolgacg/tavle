@@ -6428,5 +6428,107 @@
     "change_mwh": -5.7
    }
   ]
+ },
+ {
+  "night": "2026-12-05",
+  "at_utc": "2026-12-05T14:59:48Z",
+  "settled_hi": "2026-11-25T23:00:00",
+  "realtime_hi": "2026-12-05T14:00:00",
+  "day_ahead_hi": "2026-12-05T22:00:00",
+  "settlement_lag_days": 9,
+  "rows": 129762,
+  "baseline": false,
+  "window_rows": 34054,
+  "appeared": {
+   "day-ahead": 384,
+   "intraday": 384,
+   "five-hour": 384,
+   "one-hour": 384,
+   "real-time": 382,
+   "settled": 336
+  },
+  "vanished": {
+   "day-ahead": 384,
+   "intraday": 384,
+   "five-hour": 384,
+   "one-hour": 384,
+   "real-time": 384,
+   "settled": 384
+  },
+  "revised": {
+   "day-ahead": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "intraday": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "five-hour": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "one-hour": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "real-time": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "settled": {
+    "n": 147,
+    "max_abs_mwh": 14854.53,
+    "mean_abs_mwh": 134.46
+   }
+  },
+  "unchanged": 31653,
+  "largest": [
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-17T23:00:00",
+    "version": "settled",
+    "before_mwh": 19340.9,
+    "after_mwh": 4486.3,
+    "change_mwh": -14854.5
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-18T09:00:00",
+    "version": "settled",
+    "before_mwh": 4616.3,
+    "after_mwh": 4335.1,
+    "change_mwh": -281.2
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-18T10:00:00",
+    "version": "settled",
+    "before_mwh": 4657.1,
+    "after_mwh": 4376.0,
+    "change_mwh": -281.1
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-18T12:00:00",
+    "version": "settled",
+    "before_mwh": 4666.8,
+    "after_mwh": 4389.7,
+    "change_mwh": -277.1
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-18T13:00:00",
+    "version": "settled",
+    "before_mwh": 4585.3,
+    "after_mwh": 4310.3,
+    "change_mwh": -274.9
+   }
+  ]
  }
 ]

@@ -6530,5 +6530,107 @@
     "change_mwh": -274.9
    }
   ]
+ },
+ {
+  "night": "2026-12-06",
+  "at_utc": "2026-12-06T14:59:14Z",
+  "settled_hi": "2026-11-26T23:00:00",
+  "realtime_hi": "2026-12-06T14:00:00",
+  "day_ahead_hi": "2026-12-06T22:00:00",
+  "settlement_lag_days": 9,
+  "rows": 130050,
+  "baseline": false,
+  "window_rows": 34054,
+  "appeared": {
+   "day-ahead": 48,
+   "intraday": 48,
+   "five-hour": 48,
+   "one-hour": 48,
+   "real-time": 48,
+   "settled": 48
+  },
+  "vanished": {
+   "day-ahead": 48,
+   "intraday": 48,
+   "five-hour": 48,
+   "one-hour": 48,
+   "real-time": 48,
+   "settled": 48
+  },
+  "revised": {
+   "day-ahead": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "intraday": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "five-hour": {
+    "n": 1,
+    "max_abs_mwh": 1.21,
+    "mean_abs_mwh": 1.21
+   },
+   "one-hour": {
+    "n": 1,
+    "max_abs_mwh": 1.63,
+    "mean_abs_mwh": 1.63
+   },
+   "real-time": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "settled": {
+    "n": 61,
+    "max_abs_mwh": 6010.43,
+    "mean_abs_mwh": 701.57
+   }
+  },
+  "unchanged": 33703,
+  "largest": [
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-21T18:00:00",
+    "version": "settled",
+    "before_mwh": 9327.2,
+    "after_mwh": 3316.8,
+    "change_mwh": -6010.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-21T01:00:00",
+    "version": "settled",
+    "before_mwh": 8497.2,
+    "after_mwh": 3426.5,
+    "change_mwh": -5070.7
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-21T17:00:00",
+    "version": "settled",
+    "before_mwh": 8058.7,
+    "after_mwh": 3449.5,
+    "change_mwh": -4609.2
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-21T19:00:00",
+    "version": "settled",
+    "before_mwh": 7411.4,
+    "after_mwh": 3068.0,
+    "change_mwh": -4343.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-21T22:00:00",
+    "version": "settled",
+    "before_mwh": 5528.4,
+    "after_mwh": 2149.6,
+    "change_mwh": -3378.8
+   }
+  ]
  }
 ]

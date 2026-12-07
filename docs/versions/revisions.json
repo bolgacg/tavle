@@ -6632,5 +6632,107 @@
     "change_mwh": -3378.8
    }
   ]
+ },
+ {
+  "night": "2026-12-07",
+  "at_utc": "2026-12-07T17:48:42Z",
+  "settled_hi": "2026-11-27T23:00:00",
+  "realtime_hi": "2026-12-07T17:00:00",
+  "day_ahead_hi": "2026-12-08T22:00:00",
+  "settlement_lag_days": 9,
+  "rows": 130400,
+  "baseline": false,
+  "window_rows": 33828,
+  "appeared": {
+   "day-ahead": 96,
+   "intraday": 48,
+   "five-hour": 52,
+   "one-hour": 52,
+   "real-time": 54,
+   "settled": 48
+  },
+  "vanished": {
+   "day-ahead": 96,
+   "intraday": 96,
+   "five-hour": 96,
+   "one-hour": 96,
+   "real-time": 96,
+   "settled": 96
+  },
+  "revised": {
+   "day-ahead": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "intraday": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "five-hour": {
+    "n": 1,
+    "max_abs_mwh": 0.79,
+    "mean_abs_mwh": 0.79
+   },
+   "one-hour": {
+    "n": 1,
+    "max_abs_mwh": 2.25,
+    "mean_abs_mwh": 2.25
+   },
+   "real-time": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "settled": {
+    "n": 235,
+    "max_abs_mwh": 52.01,
+    "mean_abs_mwh": 20.1
+   }
+  },
+  "unchanged": 33241,
+  "largest": [
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-20T10:00:00",
+    "version": "settled",
+    "before_mwh": 924.5,
+    "after_mwh": 872.4,
+    "change_mwh": -52.0
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-20T11:00:00",
+    "version": "settled",
+    "before_mwh": 949.1,
+    "after_mwh": 897.6,
+    "change_mwh": -51.6
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-23T03:00:00",
+    "version": "settled",
+    "before_mwh": 2177.7,
+    "after_mwh": 2228.9,
+    "change_mwh": 51.2
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-20T12:00:00",
+    "version": "settled",
+    "before_mwh": 1020.3,
+    "after_mwh": 969.2,
+    "change_mwh": -51.1
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-20T14:00:00",
+    "version": "settled",
+    "before_mwh": 1232.8,
+    "after_mwh": 1182.4,
+    "change_mwh": -50.4
+   }
+  ]
  }
 ]

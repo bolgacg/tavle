@@ -7244,5 +7244,107 @@
     "change_mwh": 5.3
    }
   ]
+ },
+ {
+  "night": "2026-12-14",
+  "at_utc": "2026-12-14T23:36:34Z",
+  "settled_hi": "2026-12-04T23:00:00",
+  "realtime_hi": "2026-12-14T23:00:00",
+  "day_ahead_hi": "2026-12-15T22:00:00",
+  "settlement_lag_days": 10,
+  "rows": 132500,
+  "baseline": false,
+  "window_rows": 33912,
+  "appeared": {
+   "day-ahead": 48,
+   "intraday": 96,
+   "five-hour": 54,
+   "one-hour": 54,
+   "real-time": 54,
+   "settled": 48
+  },
+  "vanished": {
+   "day-ahead": 48,
+   "intraday": 48,
+   "five-hour": 48,
+   "one-hour": 48,
+   "real-time": 48,
+   "settled": 48
+  },
+  "revised": {
+   "day-ahead": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "intraday": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "five-hour": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "one-hour": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "real-time": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "settled": {
+    "n": 296,
+    "max_abs_mwh": 29.89,
+    "mean_abs_mwh": 5.13
+   }
+  },
+  "unchanged": 33262,
+  "largest": [
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-17T02:00:00",
+    "version": "settled",
+    "before_mwh": 761.5,
+    "after_mwh": 791.4,
+    "change_mwh": 29.9
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-17T08:00:00",
+    "version": "settled",
+    "before_mwh": 501.3,
+    "after_mwh": 526.7,
+    "change_mwh": 25.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-17T09:00:00",
+    "version": "settled",
+    "before_mwh": 676.0,
+    "after_mwh": 697.7,
+    "change_mwh": 21.7
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-11-17T03:00:00",
+    "version": "settled",
+    "before_mwh": 458.4,
+    "after_mwh": 478.9,
+    "change_mwh": 20.5
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-01T22:00:00",
+    "version": "settled",
+    "before_mwh": 5053.9,
+    "after_mwh": 5066.3,
+    "change_mwh": 12.4
+   }
+  ]
  }
 ]

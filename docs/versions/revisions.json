@@ -7652,5 +7652,107 @@
     "change_mwh": -436.6
    }
   ]
+ },
+ {
+  "night": "2026-12-19",
+  "at_utc": "2026-12-19T11:17:45Z",
+  "settled_hi": "2026-12-09T23:00:00",
+  "realtime_hi": "2026-12-19T11:00:00",
+  "day_ahead_hi": "2026-12-19T22:00:00",
+  "settlement_lag_days": 9,
+  "rows": 133772,
+  "baseline": false,
+  "window_rows": 34032,
+  "appeared": {
+   "day-ahead": 48,
+   "intraday": 48,
+   "five-hour": 46,
+   "one-hour": 46,
+   "real-time": 48,
+   "settled": 48
+  },
+  "vanished": {
+   "day-ahead": 48,
+   "intraday": 48,
+   "five-hour": 48,
+   "one-hour": 48,
+   "real-time": 48,
+   "settled": 48
+  },
+  "revised": {
+   "day-ahead": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "intraday": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "five-hour": {
+    "n": 2,
+    "max_abs_mwh": 3.63,
+    "mean_abs_mwh": 2.65
+   },
+   "one-hour": {
+    "n": 2,
+    "max_abs_mwh": 10.96,
+    "mean_abs_mwh": 7.29
+   },
+   "real-time": {
+    "n": 0,
+    "max_abs_mwh": 0.0,
+    "mean_abs_mwh": null
+   },
+   "settled": {
+    "n": 348,
+    "max_abs_mwh": 46.34,
+    "mean_abs_mwh": 2.53
+   }
+  },
+  "unchanged": 33396,
+  "largest": [
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-08T10:00:00",
+    "version": "settled",
+    "before_mwh": 411.0,
+    "after_mwh": 364.7,
+    "change_mwh": -46.3
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-08T12:00:00",
+    "version": "settled",
+    "before_mwh": 241.0,
+    "after_mwh": 204.5,
+    "change_mwh": -36.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-06T16:00:00",
+    "version": "settled",
+    "before_mwh": 334.3,
+    "after_mwh": 297.9,
+    "change_mwh": -36.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-08T11:00:00",
+    "version": "settled",
+    "before_mwh": 264.5,
+    "after_mwh": 228.2,
+    "change_mwh": -36.4
+   },
+   {
+    "area": "DK1",
+    "hour_utc": "2026-12-06T17:00:00",
+    "version": "settled",
+    "before_mwh": 324.8,
+    "after_mwh": 289.8,
+    "change_mwh": -35.1
+   }
+  ]
  }
 ]
